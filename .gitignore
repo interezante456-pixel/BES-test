@@ -1,0 +1,74 @@
+doc/
+arquitectura.html
+
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Database / uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+postgres_data/
+redis_data/
+*.sql
+!backend/prisma/migrations/**/*.sql
+
+# Generator scripts & presentation PDFs
+generate_pdf.js
+generate_documentation_pdf.js
+generate_reporte_dueno_pdf.js
+Resumen_Exposicion_BES.pdf
+*.pdf
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Katalon Studio & QA Test Automation
+katalon/
+.katalon/
+docs-qa/
+img sonarqube/
+*katalon*
+*.prj
+
+# Agent & AI assistant artifacts
+.Agent/
+.agents/
+.claude/
+frontend/AGENTS.md
+mcp_config.json
+
+# Academic reports, presentations & delivery packages (kept locally only)
+/ENTREGA_FINAL_BES/
+/antecedentes.md
+/*.doc
+/*.docx
+/*.pptx
+/*.xlsx
+
+# Archives & Large files
+*.tar
+*.tar.gz
+*.zip
